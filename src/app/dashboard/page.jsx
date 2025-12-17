@@ -1,0 +1,13 @@
+import Header from "@/components/Header";
+import Title from "@/components/Title";
+import React from "react";
+
+const Dashboard = () => {
+  return (
+    <div>
+      <Title>Welcome to Dashboard</Title>
+    </div>
+  );
+};
+
+export default Dashboard;
